@@ -1,0 +1,6 @@
+# Generated at runtime: panel size/position
+panel.json
+
+# Notes live INSIDE the folders they describe, never here
+_NOTE.md
+*.log
